@@ -1,5 +1,7 @@
 # AntiHabit（原生桌面 + 随机小部件）
 
+> 产品说明见 [PRODUCT.md](PRODUCT.md)
+
 一款 Kotlin + Jetpack Compose 编写的极简反成瘾工具：**保留手机原生桌面**，只把被标记为「高成瘾」的应用放进一个 4×4 随机小部件里，让它们的位置不断变化，并在打开前强制 5 秒冷静期。
 
 最低支持 Android 8.0（API 26），编译/目标 SDK 35。
