@@ -39,6 +39,9 @@ jobs:
           yes | "$SDKMANAGER" --licenses > /dev/null || true
           "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
 
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
       - name: Build, test and lint
         run: ./gradlew assembleDebug testDebugUnitTest lintDebug --no-daemon
 
