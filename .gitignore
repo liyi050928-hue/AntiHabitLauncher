@@ -13,3 +13,8 @@ local.properties
 # build outputs
 **/build/
 *.apk
+
+# signing material (never commit)
+keystore.properties
+*.jks
+*.keystore
