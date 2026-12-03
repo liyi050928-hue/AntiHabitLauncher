@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 2x2 图标网格，右下角用警示红标出「被管控」的应用 -->
+    <path
+        android:fillColor="#E8E8ED"
+        android:pathData="M32,42 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+    <path
+        android:fillColor="#E8E8ED"
+        android:fillAlpha="0.55"
+        android:pathData="M56,42 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+    <path
+        android:fillColor="#E8E8ED"
+        android:fillAlpha="0.55"
+        android:pathData="M32,66 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M56,66 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+</vector>

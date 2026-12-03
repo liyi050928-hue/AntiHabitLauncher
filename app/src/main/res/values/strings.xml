@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AntiHabit</string>
+    <string name="widget_description">只展示被标记的高成瘾应用，并随机换位置</string>
+</resources>
